@@ -7,7 +7,7 @@
     },
     {
       "name": "Borja",
-      "hens": 2
+      "hens": 1
     },
     {
       "name": "Jonatan",
@@ -31,11 +31,11 @@
     },
     {
       "name": "Laureano",
-      "hens": 3
+      "hens": 2
     },
     {
       "name": "Dani",
-      "hens": 2
+      "hens": 1
     },
     {
       "name": "Nazaré",
@@ -43,14 +43,6 @@
     },
     {
       "name": "Eduardo",
-      "hens": 2
-    },
-    {
-      "name": "Ubaldo",
-      "hens": 1
-    },
-    {
-      "name": "Enol",
       "hens": 1
     }
   ]
