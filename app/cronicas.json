@@ -2,6 +2,20 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-14-provisional",
+      "title": "🔥 Ordieres planta 69 puntos y pide que termine la jornada… pero Laviana todavía tiene munición",
+      "url": "cronica-jornada-14-provisional.html",
+      "round": 14,
+      "kind": "cronica",
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "eyebrow": "LA REDACCIÓN · JORNADA 14 · PROVISIONAL DEL DOMINGO",
+      "excerpt": "Ordieres manda con 69 y solo espera a Quagliata. Jesús suma 48, Enol 44 y Ubaldo conserva nueve pendientes. La jornada y la general siguen abiertas.",
+      "published_at": "2026-11-29T11:43:50.109Z",
+      "consulted_at": "2026-11-29T12:39:00+01:00"
+    },
+    {
       "id": "previa-jornada-14-2026-11-27",
       "title": "🔥 Laviana enciende la jornada 14: Jonatan saca a Zabiri, Juanín apunta con Mbappé y nadie firma la paz",
       "url": "previa-jornada-14-2026-11-27.html",
