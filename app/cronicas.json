@@ -2,6 +2,20 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-14-lunes-provisional",
+      "title": "🔥 Raphinha dispara a Enol hasta los 98: Jesús necesita una noche de portero legendario",
+      "url": "cronica-jornada-14-lunes-provisional.html",
+      "round": 14,
+      "kind": "cronica",
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "eyebrow": "LA REDACCIÓN · JORNADA 14 · PROVISIONAL DEL LUNES",
+      "excerpt": "Enol lidera con 98 y espera a Omar El Hilali. Jesús suma 83 y conserva a Fortuño; el Espanyol–Getafe decidirá las últimas posiciones de la jornada.",
+      "published_at": "2026-11-30T08:34:15.204Z",
+      "consulted_at": "2026-11-30T09:30:00+01:00"
+    },
+    {
       "id": "cronica-jornada-14-provisional",
       "title": "🔥 Ordieres planta 69 puntos y pide que termine la jornada… pero Laviana todavía tiene munición",
       "url": "cronica-jornada-14-provisional.html",
