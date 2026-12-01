@@ -1976,6 +1976,122 @@
           "reason": "Corrección oficial de Comunio: notas Athletic–Espanyol; nueva clasificación 25/11/2026"
         }
       ]
+    },
+    {
+      "round": 14,
+      "order": 17,
+      "status": "final",
+      "source": "Tres capturas oficiales de Comunio facilitadas el 01/12/2026",
+      "results": [
+        {
+          "id": "Enol",
+          "position": 1,
+          "points": 104,
+          "value": 79370000
+        },
+        {
+          "id": "Jesus",
+          "position": 2,
+          "points": 91,
+          "value": 64960000
+        },
+        {
+          "id": "Jonatan",
+          "position": 3,
+          "points": 78,
+          "value": 62240000
+        },
+        {
+          "id": "Laureano",
+          "position": 4,
+          "points": 73,
+          "value": 91000000
+        },
+        {
+          "id": "Nazaré",
+          "position": 5,
+          "points": 73,
+          "value": 64390000
+        },
+        {
+          "id": "Adrian",
+          "position": 6,
+          "points": 71,
+          "value": 52950000
+        },
+        {
+          "id": "Ordieres",
+          "position": 7,
+          "points": 70,
+          "value": 43210000
+        },
+        {
+          "id": "Juanin",
+          "position": 8,
+          "points": 58,
+          "value": 48640000
+        },
+        {
+          "id": "Borja",
+          "position": 9,
+          "points": 53,
+          "value": 66990000
+        },
+        {
+          "id": "Ubaldo",
+          "position": 10,
+          "points": 52,
+          "value": 73770000
+        },
+        {
+          "id": "Dani",
+          "position": 11,
+          "points": 51,
+          "value": 47350000
+        },
+        {
+          "id": "Jorge",
+          "position": 12,
+          "points": 51,
+          "value": 59480000
+        },
+        {
+          "id": "Vizcaino",
+          "position": 13,
+          "points": 39,
+          "value": 57220000
+        },
+        {
+          "id": "David",
+          "position": 14,
+          "points": 39,
+          "value": 56850000
+        },
+        {
+          "id": "Eduardo",
+          "position": 15,
+          "points": 37,
+          "value": 62820000
+        },
+        {
+          "id": "PABLO",
+          "position": 16,
+          "points": 36,
+          "value": 74210000
+        },
+        {
+          "id": "Efren",
+          "position": 17,
+          "points": 31,
+          "value": 59490000
+        },
+        {
+          "id": "Carlos",
+          "position": 18,
+          "points": 29,
+          "value": 57590000
+        }
+      ]
     }
   ]
 }
