@@ -2092,6 +2092,124 @@
           "value": 57590000
         }
       ]
+    },
+    {
+      "round": "23A",
+      "order": 18,
+      "type": "extra",
+      "status": "final",
+      "label": "Jornada 23 adelantada · Supercopa (2 dic.)",
+      "source": "Tres capturas oficiales de Comunio aportadas por el administrador el 3 de diciembre de 2026; partidos adelantados del 2 de diciembre",
+      "results": [
+        {
+          "id": "Efren",
+          "position": 1,
+          "points": 56,
+          "value": 61450000
+        },
+        {
+          "id": "Enol",
+          "position": 2,
+          "points": 27,
+          "value": 84780000
+        },
+        {
+          "id": "Ubaldo",
+          "position": 3,
+          "points": 27,
+          "value": 74560000
+        },
+        {
+          "id": "Jesus",
+          "position": 4,
+          "points": 23,
+          "value": 68290000
+        },
+        {
+          "id": "Borja",
+          "position": 5,
+          "points": 20,
+          "value": 67660000
+        },
+        {
+          "id": "Laureano",
+          "position": 6,
+          "points": 17,
+          "value": 89060000
+        },
+        {
+          "id": "Eduardo",
+          "position": 7,
+          "points": 17,
+          "value": 60290000
+        },
+        {
+          "id": "Jorge",
+          "position": 8,
+          "points": 17,
+          "value": 63150000
+        },
+        {
+          "id": "PABLO",
+          "position": 9,
+          "points": 16,
+          "value": 72790000
+        },
+        {
+          "id": "Dani",
+          "position": 10,
+          "points": 15,
+          "value": 48830000
+        },
+        {
+          "id": "Jonatan",
+          "position": 11,
+          "points": 13,
+          "value": 63240000
+        },
+        {
+          "id": "Adrian",
+          "position": 12,
+          "points": 9,
+          "value": 54910000
+        },
+        {
+          "id": "Juanin",
+          "position": 13,
+          "points": 7,
+          "value": 47290000
+        },
+        {
+          "id": "Vizcaino",
+          "position": 14,
+          "points": 6,
+          "value": 57800000
+        },
+        {
+          "id": "Nazaré",
+          "position": 15,
+          "points": 0,
+          "value": 67300000
+        },
+        {
+          "id": "David",
+          "position": 16,
+          "points": 0,
+          "value": 50710000
+        },
+        {
+          "id": "Ordieres",
+          "position": 17,
+          "points": 0,
+          "value": 42840000
+        },
+        {
+          "id": "Carlos",
+          "position": 18,
+          "points": -16,
+          "value": 60710000
+        }
+      ]
     }
   ]
 }
