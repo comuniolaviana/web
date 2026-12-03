@@ -2094,12 +2094,12 @@
       ]
     },
     {
-      "round": "23A",
+      "round": "EXTRA-2026-12-02",
       "order": 18,
       "type": "extra",
       "status": "final",
-      "label": "Jornada 23 adelantada · Supercopa (2 dic.)",
-      "source": "Tres capturas oficiales de Comunio aportadas por el administrador el 3 de diciembre de 2026; partidos adelantados del 2 de diciembre",
+      "label": "Jornada extra de Liga · partidos aplazados (2 dic.)",
+      "source": "Tres capturas oficiales de Comunio aportadas el 3 de diciembre de 2026; jornada extra por partidos aplazados disputados el 2 de diciembre",
       "results": [
         {
           "id": "Efren",
