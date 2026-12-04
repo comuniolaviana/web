@@ -2128,14 +2128,16 @@
         {
           "id": "Borja",
           "position": 5,
-          "points": 20,
-          "value": 67660000
+          "points": 21,
+          "value": 67660000,
+          "correction_note": "Grimaldo (Atlético): Sofascore 7,2→7,3; +1 punto, corrección oficial Comunio 4/12/2026"
         },
         {
           "id": "Laureano",
           "position": 6,
           "points": 17,
-          "value": 89060000
+          "value": 89060000,
+          "correction_note": "João Cancelo +1 y Le Normand −1; saldo neto 0, corrección oficial Comunio 4/12/2026"
         },
         {
           "id": "Eduardo",
@@ -2208,6 +2210,23 @@
           "position": 18,
           "points": -16,
           "value": 60710000
+        }
+      ],
+      "corrections": [
+        {
+          "manager": "Borja",
+          "player": "Grimaldo",
+          "delta": 1,
+          "reason": "Corrección oficial Sofascore Barcelona–Atlético; 4/12/2026"
+        },
+        {
+          "manager": "Laureano",
+          "players": [
+            "João Cancelo",
+            "Le Normand"
+          ],
+          "delta": 0,
+          "reason": "João Cancelo +1 y Le Normand −1, saldo cero; 4/12/2026"
         }
       ]
     }
