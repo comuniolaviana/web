@@ -1,0 +1,776 @@
+{
+  "season": "2026/27",
+  "round": 15,
+  "source": "Texto de alineaciones guardadas de Comuniate aportado por el administrador de Comunio Laviana el 4/12/2026",
+  "source_status": "captura de onces guardados; no garantiza alineación oficial al cierre",
+  "status": "referencia-provisional",
+  "scoring": "Solo sumar puntos individuales específicos de la jornada 15 publicados por Comuniazo, para futbolistas del once. No incluir futbolistas fuera del once. Ausencia de dato = pendiente, no cero.",
+  "excluded": [
+    "Equipo Malo"
+  ],
+  "incidencias": [
+    "Adrián Montes tiene 10 titulares, falta un defensa; no se completa automáticamente",
+    "Verificar que las alineaciones guardadas coincidan con las definitivas antes de registrar resultados oficiales",
+    "No sumar puntos de temporada ni sobrescribir jornadas oficiales"
+  ],
+  "managers": [
+    {
+      "id": "Adrian",
+      "nombre": "ADRIÁN MONTES",
+      "formacion": "4-4-2",
+      "plantilla_declarada": 11,
+      "once": {
+        "PT": [
+          "Dimitrievski"
+        ],
+        "DF": [
+          "Cubarsí",
+          "Laporte",
+          "Ville Koski"
+        ],
+        "MC": [
+          "Isi Palazón",
+          "Kang-In Lee",
+          "Lemar",
+          "Rubén Vargas"
+        ],
+        "DL": [
+          "Danjuma",
+          "Gordon"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "MC",
+          "jugador": "Buchanan"
+        }
+      ],
+      "numero_titulares": 10
+    },
+    {
+      "id": "Borja",
+      "nombre": "BORJA",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 12,
+      "once": {
+        "PT": [
+          "Matías Dituro"
+        ],
+        "DF": [
+          "César Tárrega",
+          "Grimaldo",
+          "Hugo Rincón"
+        ],
+        "MC": [
+          "Antony",
+          "Carlos Macia",
+          "Moi Gómez",
+          "Prati"
+        ],
+        "DL": [
+          "Lucas Stassin",
+          "Nico Williams",
+          "Vinícius Júnior"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Sebastián Cáceres"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Carlos",
+      "nombre": "CARLOS1926",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 12,
+      "once": {
+        "PT": [
+          "Unai Simón"
+        ],
+        "DF": [
+          "Catena",
+          "Gabriel Suazo",
+          "Hancko"
+        ],
+        "MC": [
+          "Bryan Zaragoza",
+          "Isco",
+          "Iván Martín",
+          "Javier Guerra",
+          "Álex Berenguer"
+        ],
+        "DL": [
+          "Nsongo",
+          "Sergio Camello"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Carlos Puga"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Dani",
+      "nombre": "DANI",
+      "formacion": "4-5-1",
+      "plantilla_declarada": 17,
+      "once": {
+        "PT": [
+          "Gulácsi"
+        ],
+        "DF": [
+          "Daniel Vivian",
+          "Gerard Martín",
+          "Héctor Bellerín",
+          "Marcos Llorente"
+        ],
+        "MC": [
+          "Marc Roca",
+          "Nelson Deossa",
+          "Peio Canales",
+          "Sancet",
+          "Tchouaméni"
+        ],
+        "DL": [
+          "Iker Luque"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Pau Navarro"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Yeray Álvarez"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Ilias Akhomach"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Nathan Saliba"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Ruiz de Galarreta"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Robbie Ure"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "David",
+      "nombre": "DAVID GARCÍA",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 15,
+      "once": {
+        "PT": [
+          "Sivera"
+        ],
+        "DF": [
+          "Loureiro",
+          "Marc Bartra",
+          "Pablo Ramón"
+        ],
+        "MC": [
+          "Abde Ezzalzouli",
+          "Hugo Álvarez",
+          "Jon Moncayola",
+          "Luismi Cruz",
+          "Swedberg"
+        ],
+        "DL": [
+          "Budimir",
+          "Nicolas Pépé"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "De Haas"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Diego Llorente"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Xavi Espart"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Dotor"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Eduardo",
+      "nombre": "EDUARDO IGLESIAS",
+      "formacion": "4-3-3",
+      "plantilla_declarada": 13,
+      "once": {
+        "PT": [
+          "Radu"
+        ],
+        "DF": [
+          "Aïssa Mandi",
+          "Huijsen",
+          "Marc Pubill",
+          "Sergio Carreira"
+        ],
+        "MC": [
+          "Carlos Soler",
+          "Guido Rodríguez",
+          "Kubo"
+        ],
+        "DL": [
+          "Brugui",
+          "Julián Álvarez",
+          "Umar Sadiq"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "MC",
+          "jugador": "Aimar Oroz"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Harvey Elliot"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Efren",
+      "nombre": "EFRÉN GARCÍA",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 16,
+      "once": {
+        "PT": [
+          "Oblak"
+        ],
+        "DF": [
+          "Adriá Altimira",
+          "Diego Rico",
+          "Rüdiger"
+        ],
+        "MC": [
+          "Camavinga",
+          "Fede Valverde",
+          "Koke",
+          "Requena"
+        ],
+        "DL": [
+          "Enes Ünal",
+          "Lucas Boyé",
+          "Toni Martínez"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Cristian Romero"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Dumfries"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Juan Foyth"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Luis Rioja"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Jonathan David"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Enol",
+      "nombre": "ENOL MARTÍNEZ",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 15,
+      "once": {
+        "PT": [
+          "Emil Audero"
+        ],
+        "DF": [
+          "Juan Iglesias",
+          "Kike Salas",
+          "Ratiu"
+        ],
+        "MC": [
+          "Agoumé",
+          "Johnny Cardoso",
+          "Sucic",
+          "Álex Baena"
+        ],
+        "DL": [
+          "Guedes",
+          "Raphinha",
+          "Williams"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Gayà"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Aleix Febas"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Olasagasti"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Pablo Ibáñez"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Jesus",
+      "nombre": "JESÚS MONTORO SILVA",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 13,
+      "once": {
+        "PT": [
+          "Fortuño"
+        ],
+        "DF": [
+          "Adrián de la Fuente",
+          "Belocian",
+          "Lejeune"
+        ],
+        "MC": [
+          "Alejandro Santiago",
+          "Arda Güler",
+          "Giuliano Simeone",
+          "Jorge de Frutos"
+        ],
+        "DL": [
+          "Ferran Jutglà",
+          "Iván Romero",
+          "Mikautadze"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "MC",
+          "jugador": "Gorrotxategi"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Hugo Duro"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Jonatan",
+      "nombre": "JONATAN M A",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 14,
+      "once": {
+        "PT": [
+          "Leo Román"
+        ],
+        "DF": [
+          "Buba Sangaré",
+          "Cucurella",
+          "Renato Veiga"
+        ],
+        "MC": [
+          "Comesaña",
+          "Dani Olmo",
+          "Lucas Cepeda",
+          "Pape Gueye"
+        ],
+        "DL": [
+          "Ayoze Pérez",
+          "Cucho Hernández",
+          "Isaac Romero"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "PT",
+          "jugador": "Álvaro Fernández"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Facundo Bernal"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Zabiri"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Jorge",
+      "nombre": "JORGE FERNÁNDEZ",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 14,
+      "once": {
+        "PT": [
+          "Courtois"
+        ],
+        "DF": [
+          "Adrià Pedrosa",
+          "Andrés Castrín",
+          "Djené"
+        ],
+        "MC": [
+          "Fofana",
+          "Gonzalo Villar",
+          "Javier Hernández",
+          "Pablo Barrios",
+          "Raúl Moro"
+        ],
+        "DL": [
+          "Diomande",
+          "Satriano"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Maffeo"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Dani Ceballos"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Dani Lorenzo"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Juanin",
+      "nombre": "JUANÍN VALENCIA",
+      "formacion": "4-4-2",
+      "plantilla_declarada": 11,
+      "once": {
+        "PT": [
+          "David Soria"
+        ],
+        "DF": [
+          "Boyomo",
+          "Mamadou Sarr",
+          "Rosier",
+          "Víctor Chust"
+        ],
+        "MC": [
+          "Ejuke",
+          "Federico Redondo",
+          "Giorgi Kochorashvili",
+          "Rodrigo Riquelme"
+        ],
+        "DL": [
+          "Mbappé",
+          "Otorbi"
+        ]
+      },
+      "fuera_del_once": [],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Laureano",
+      "nombre": "LAUREANO",
+      "formacion": "3-4-3",
+      "plantilla_declarada": 14,
+      "once": {
+        "PT": [
+          "Álvaro Valles"
+        ],
+        "DF": [
+          "Joao Cancelo",
+          "Natan",
+          "Yuri Berchiche"
+        ],
+        "MC": [
+          "Ilaix Moriba",
+          "Pathé Ciss",
+          "Pedri",
+          "Unai López"
+        ],
+        "DL": [
+          "Adrián Niño",
+          "Aubameyang",
+          "Roberto Fernández"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "PT",
+          "jugador": "Joan García"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Marcos Alonso"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Robert Navarro"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Nazaré",
+      "nombre": "NAZARÉ ÁLVAREZ",
+      "formacion": "4-5-1",
+      "plantilla_declarada": 16,
+      "once": {
+        "PT": [
+          "Agirrezabala"
+        ],
+        "DF": [
+          "Johan Mojica",
+          "Omar El Hilali",
+          "Roy Revivo",
+          "Zaid Romero"
+        ],
+        "MC": [
+          "Bellingham",
+          "Canales",
+          "Félix Correia",
+          "Rubén García",
+          "Ángel Pérez"
+        ],
+        "DL": [
+          "Oluwaseyi"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Leandro Cabrera"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Antonio Blanco"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Gerenabarrena"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Germán Valera"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Iván Azón"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Ordieres",
+      "nombre": "ORDIERES DAVID",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 15,
+      "once": {
+        "PT": [
+          "Alfonso Herrero"
+        ],
+        "DF": [
+          "Diakhaby",
+          "Nahuel Tenaglia",
+          "Quagliata"
+        ],
+        "MC": [
+          "Aleñá",
+          "David Larrubia",
+          "Denis Suárez",
+          "Fornals",
+          "Hjulmand"
+        ],
+        "DL": [
+          "Fernando Niño",
+          "Mariano Díaz"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "PT",
+          "jugador": "Eriksson"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Konaté"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Pablo García"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Andrés Martín"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "PABLO",
+      "nombre": "PABLO",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 14,
+      "once": {
+        "PT": [
+          "Ryan"
+        ],
+        "DF": [
+          "Alex Freeman",
+          "Copete",
+          "José Giménez"
+        ],
+        "MC": [
+          "Javi Morcillo",
+          "Marc Casadó",
+          "Pepelu",
+          "Rodri Hernández",
+          "Yeremay"
+        ],
+        "DL": [
+          "Adeyemi",
+          "Oyarzabal"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Diego Murillo"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Javi Rodríguez"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Etta Eyong"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Ubaldo",
+      "nombre": "UBALDO MERINO",
+      "formacion": "4-5-1",
+      "plantilla_declarada": 15,
+      "once": {
+        "PT": [
+          "Alex Remiro"
+        ],
+        "DF": [
+          "Eric García",
+          "Fran García",
+          "Jorge Salinas",
+          "Sergio Gómez"
+        ],
+        "MC": [
+          "Alberto Moleiro",
+          "Amatucci",
+          "Edu Expósito",
+          "Pere Milla",
+          "Íñigo Vicente"
+        ],
+        "DL": [
+          "Oskarsson"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Abel Bretones"
+        },
+        {
+          "posicion": "DF",
+          "jugador": "Sergi Cardona"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Miguel Román"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Lamine Yamal"
+        }
+      ],
+      "numero_titulares": 11
+    },
+    {
+      "id": "Vizcaino",
+      "nombre": "VIZCAÍNO",
+      "formacion": "3-5-2",
+      "plantilla_declarada": 15,
+      "once": {
+        "PT": [
+          "Vlachodimos"
+        ],
+        "DF": [
+          "Carlos Romero",
+          "Jon Martín",
+          "Santiago Mouriño"
+        ],
+        "MC": [
+          "Bernardo Silva",
+          "Fermín López",
+          "Mario Soriano",
+          "Thiago Fernández",
+          "Álvaro García"
+        ],
+        "DL": [
+          "Borja Iglesias",
+          "Gerard Moreno"
+        ]
+      },
+      "fuera_del_once": [
+        {
+          "posicion": "DF",
+          "jugador": "Jon Aramburu"
+        },
+        {
+          "posicion": "MC",
+          "jugador": "Marc Bernal"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Chupe"
+        },
+        {
+          "posicion": "DL",
+          "jugador": "Iago Aspas"
+        }
+      ],
+      "numero_titulares": 11
+    }
+  ]
+}
