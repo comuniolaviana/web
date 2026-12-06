@@ -2,6 +2,19 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-15-domingo-2026-12-06",
+      "kind": "cronica",
+      "title": "¡Vizcaíno y Jesús se escapan, Ubaldo aguanta y Enol guarda la artillería!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 15 · DOMINGO PROVISIONAL",
+      "excerpt": "Vizcaíno manda con 60 y Jesús suma 58. Ubaldo lleva 51 con casi todo jugado; Enol, 43 con mucha artillería pendiente. Crónica del domingo con puntos de Comuniazo y los 18 mánagers.",
+      "url": "cronica-jornada-15-domingo-2026-12-06.html",
+      "round": 15,
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "published_at": "2026-12-06T09:30:00+01:00"
+    },
+    {
       "id": "previa-jornada-15-2026-12-04",
       "kind": "previa",
       "title": "📰 Ubaldo se queda sin Lamine y la jornada se abre",
