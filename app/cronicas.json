@@ -2,6 +2,19 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-15-lunes-2026-12-07",
+      "kind": "cronica",
+      "title": "¡Adrián revienta la jornada, Pablo y Jesús le pisan los talones y Enol guarda las últimas balas!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 15 · LUNES PROVISIONAL",
+      "excerpt": "Adrián manda con 75 puntos, Pablo y Jesús empatan a 73. Jonatan y Vizcaíno llevan 60, y el Sevilla–Málaga todavía puede decidir la jornada.",
+      "url": "cronica-jornada-15-lunes-2026-12-07.html",
+      "round": 15,
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "published_at": "2026-12-07T09:23:44.261Z"
+    },
+    {
       "id": "cronica-jornada-15-domingo-2026-12-06",
       "kind": "cronica",
       "title": "¡Vizcaíno y Jesús se escapan, Ubaldo aguanta y Enol guarda la artillería!",
@@ -9,10 +22,11 @@
       "excerpt": "Vizcaíno manda con 60 y Jesús suma 58. Ubaldo lleva 51 con casi todo jugado; Enol, 43 con mucha artillería pendiente. Crónica del domingo con puntos de Comuniazo y los 18 mánagers.",
       "url": "cronica-jornada-15-domingo-2026-12-06.html",
       "round": 15,
-      "status": "provisional",
+      "status": "archived-provisional",
       "provisional": true,
       "provisionalGeneral": true,
-      "published_at": "2026-12-06T09:49:57.807Z"
+      "published_at": "2026-12-06T09:49:57.807Z",
+      "archived_at": "2026-12-07"
     },
     {
       "id": "previa-jornada-15-2026-12-04",
