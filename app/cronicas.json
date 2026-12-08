@@ -2,6 +2,18 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-15",
+      "kind": "cronica",
+      "title": "¡Adrián se sale con 94, Enol se escapa y Laviana cambia de orden!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 15 · FINAL",
+      "excerpt": "Adrián arrasa con 94; Jesús y Pablo firman 73. Enol suma 69 y lidera la general con 1.029, 40 por delante de Ubaldo. Dani, Ordieres y Borja reciben las compensaciones previstas, pendientes de abono.",
+      "url": "cronica-jornada-15.html",
+      "round": 15,
+      "status": "final",
+      "provisionalGeneral": true,
+      "published_at": "2026-12-08T08:31:56.860Z"
+    },
+    {
       "id": "cronica-jornada-15-lunes-2026-12-07",
       "kind": "cronica",
       "title": "¡Adrián revienta la jornada, Pablo y Jesús le pisan los talones y Enol guarda las últimas balas!",
@@ -9,7 +21,7 @@
       "excerpt": "Adrián manda con 75 puntos, Pablo y Jesús empatan a 73. Jonatan y Vizcaíno llevan 60, y el Sevilla–Málaga todavía puede decidir la jornada.",
       "url": "cronica-jornada-15-lunes-2026-12-07.html",
       "round": 15,
-      "status": "provisional",
+      "status": "archived-provisional",
       "provisional": true,
       "provisionalGeneral": true,
       "published_at": "2026-12-07T09:23:44.261Z"
