@@ -2229,6 +2229,122 @@
           "reason": "João Cancelo +1 y Le Normand −1, saldo cero; 4/12/2026"
         }
       ]
+    },
+    {
+      "round": 15,
+      "order": 19,
+      "status": "final",
+      "source": "Tres capturas oficiales de Comunio aportadas por el administrador el 8/12/2026, después de la jornada 15",
+      "results": [
+        {
+          "id": "Enol",
+          "position": 4,
+          "points": 69,
+          "value": 83960000
+        },
+        {
+          "id": "Ubaldo",
+          "position": 11,
+          "points": 52,
+          "value": 75740000
+        },
+        {
+          "id": "Jesus",
+          "position": 2,
+          "points": 73,
+          "value": 69090000
+        },
+        {
+          "id": "Laureano",
+          "position": 13,
+          "points": 50,
+          "value": 84690000
+        },
+        {
+          "id": "Jonatan",
+          "position": 4,
+          "points": 69,
+          "value": 65900000
+        },
+        {
+          "id": "Nazaré",
+          "position": 15,
+          "points": 46,
+          "value": 69430000
+        },
+        {
+          "id": "Adrian",
+          "position": 1,
+          "points": 94,
+          "value": 57900000
+        },
+        {
+          "id": "Eduardo",
+          "position": 12,
+          "points": 51,
+          "value": 57880000
+        },
+        {
+          "id": "Vizcaino",
+          "position": 7,
+          "points": 63,
+          "value": 54070000
+        },
+        {
+          "id": "Efren",
+          "position": 8,
+          "points": 58,
+          "value": 59400000
+        },
+        {
+          "id": "PABLO",
+          "position": 2,
+          "points": 73,
+          "value": 70040000
+        },
+        {
+          "id": "Carlos",
+          "position": 6,
+          "points": 65,
+          "value": 65270000
+        },
+        {
+          "id": "Jorge",
+          "position": 8,
+          "points": 58,
+          "value": 66750000
+        },
+        {
+          "id": "Dani",
+          "position": 18,
+          "points": 37,
+          "value": 56880000
+        },
+        {
+          "id": "Borja",
+          "position": 16,
+          "points": 41,
+          "value": 71880000
+        },
+        {
+          "id": "David",
+          "position": 10,
+          "points": 57,
+          "value": 48680000
+        },
+        {
+          "id": "Juanin",
+          "position": 14,
+          "points": 49,
+          "value": 43810000
+        },
+        {
+          "id": "Ordieres",
+          "position": 17,
+          "points": 38,
+          "value": 40880000
+        }
+      ]
     }
   ]
 }
