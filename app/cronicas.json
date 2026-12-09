@@ -2,6 +2,16 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "comunicado-rayo-athletic-9-diciembre-2026",
+      "kind": "comunicado",
+      "title": "¡Hoy vuelve el Rayo–Athletic! La jornada 8 se recalcula, pero NO hay jornada extra",
+      "eyebrow": "📢 REDACCIÓN COMUNIO · COMUNICADO IMPORTANTE · 9 DICIEMBRE",
+      "excerpt": "Rayo–Athletic se reanuda hoy a las 20:00. No hay nueva alineación: podrán cambiar los puntos de los futbolistas que estaban alineados en la jornada 8 y la clasificación general.",
+      "url": "comunicado-rayo-athletic-9-diciembre-2026.html",
+      "status": "publicado",
+      "published_at": "2026-12-09T14:18:44.784Z"
+    },
+    {
       "id": "cronica-jornada-15",
       "kind": "cronica",
       "title": "¡Adrián se sale con 94, Enol se escapa y Laviana cambia de orden!",
