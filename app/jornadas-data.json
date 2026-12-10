@@ -1128,11 +1128,10 @@
     {
       "round": 8,
       "order": 10,
-      "status": "provisional",
-      "label": "Jornada 8 (provisional)",
-      "pendingMatch": "Rayo Vallecano - Athletic Club",
-      "note": "Puntuaciones provisionales facilitadas por el administrador; pueden cambiar tras disputarse el partido pendiente Rayo Vallecano–Athletic Club.",
-      "source": "Capturas de Comunio proporcionadas por el administrador",
+      "status": "final",
+      "label": "Jornada 8 · Final (Rayo–Athletic completado 9 dic.)",
+      "note": "Cierre oficial 10/12/2026 tras la reanudación del Rayo–Athletic: reconstrucción por diferencias de los 18 acumulados oficiales de Comunio respecto al histórico anterior. Todos los totales finales comprobados. Sin cambios en otras jornadas, presupuestos ni premios.",
+      "source": "Clasificación oficial de Comunio aportada el 10/12/2026 y comunicado del juego de actualización del partido Rayo–Athletic jornada 8.",
       "results": [
         {
           "id": "Vizcaino",
@@ -1153,58 +1152,58 @@
           "value": 61610000
         },
         {
-          "id": "Jesus",
+          "id": "Efren",
           "position": 4,
           "points": 62,
+          "value": 58140000
+        },
+        {
+          "id": "Jesus",
+          "position": 5,
+          "points": 58,
           "value": 60750000
         },
         {
           "id": "Jonatan",
-          "position": 5,
+          "position": 6,
           "points": 58,
           "value": 56690000
         },
         {
-          "id": "Efren",
-          "position": 6,
-          "points": 56,
-          "value": 58140000
-        },
-        {
           "id": "PABLO",
           "position": 7,
-          "points": 55,
+          "points": 58,
           "value": 78150000
         },
         {
-          "id": "Laureano",
-          "position": 8,
-          "points": 52,
-          "value": 86380000
-        },
-        {
           "id": "Carlos",
-          "position": 9,
-          "points": 52,
+          "position": 8,
+          "points": 54,
           "value": 58540000
         },
         {
-          "id": "Jorge",
+          "id": "Laureano",
+          "position": 9,
+          "points": 53,
+          "value": 86380000
+        },
+        {
+          "id": "Ordieres",
           "position": 10,
           "points": 52,
+          "value": 32560000
+        },
+        {
+          "id": "Jorge",
+          "position": 11,
+          "points": 50,
           "value": 54350000
         },
         {
           "id": "David",
-          "position": 11,
+          "position": 12,
           "points": 48,
           "value": 50170000
-        },
-        {
-          "id": "Adrian",
-          "position": 12,
-          "points": 47,
-          "value": 59980000
         },
         {
           "id": "Nazaré",
@@ -1213,34 +1212,102 @@
           "value": 55040000
         },
         {
-          "id": "Juanin",
+          "id": "Enol",
           "position": 14,
+          "points": 46,
+          "value": 66840000
+        },
+        {
+          "id": "Adrian",
+          "position": 15,
+          "points": 45,
+          "value": 59980000
+        },
+        {
+          "id": "Juanin",
+          "position": 16,
           "points": 45,
           "value": 38060000
         },
         {
-          "id": "Enol",
-          "position": 15,
-          "points": 42,
-          "value": 66840000
-        },
-        {
           "id": "Dani",
-          "position": 16,
-          "points": 36,
+          "position": 17,
+          "points": 44,
           "value": 52450000
         },
         {
           "id": "Borja",
-          "position": 17,
-          "points": 36,
+          "position": 18,
+          "points": 38,
           "value": 49590000
+        }
+      ],
+      "corrections": [
+        {
+          "id": "Carlos",
+          "before": 52,
+          "after": 54,
+          "delta": 2
+        },
+        {
+          "id": "Efren",
+          "before": 56,
+          "after": 62,
+          "delta": 6
+        },
+        {
+          "id": "Adrian",
+          "before": 47,
+          "after": 45,
+          "delta": -2
+        },
+        {
+          "id": "Jesus",
+          "before": 62,
+          "after": 58,
+          "delta": -4
+        },
+        {
+          "id": "Jorge",
+          "before": 52,
+          "after": 50,
+          "delta": -2
+        },
+        {
+          "id": "Dani",
+          "before": 36,
+          "after": 44,
+          "delta": 8
         },
         {
           "id": "Ordieres",
-          "position": 18,
-          "points": 33,
-          "value": 32560000
+          "before": 33,
+          "after": 52,
+          "delta": 19
+        },
+        {
+          "id": "Laureano",
+          "before": 52,
+          "after": 53,
+          "delta": 1
+        },
+        {
+          "id": "Enol",
+          "before": 42,
+          "after": 46,
+          "delta": 4
+        },
+        {
+          "id": "PABLO",
+          "before": 55,
+          "after": 58,
+          "delta": 3
+        },
+        {
+          "id": "Borja",
+          "before": 36,
+          "after": 38,
+          "delta": 2
         }
       ]
     },
