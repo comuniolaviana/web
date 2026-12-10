@@ -2,6 +2,18 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-8-final-2026-12-10",
+      "kind": "cronica",
+      "title": "¡Ordieres vuelve del pasado! 19 puntos rescatados y la jornada 8 cambia de cara",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 8 · CIERRE DEFINITIVO",
+      "excerpt": "Vizcaíno conserva la victoria con 69. Ordieres gana 19 puntos y sale del último puesto; Enol suma cuatro y lidera por 44. Compensaciones: Borja 1,5 M€, Dani 1 M€ y tercer premio pendiente de desempate entre Adrián y Juanín.",
+      "url": "cronica-jornada-8-final-2026-12-10.html",
+      "round": 8,
+      "status": "final",
+      "provisionalGeneral": false,
+      "published_at": "2026-12-10T16:35:09.712Z"
+    },
+    {
       "id": "comunicado-rayo-athletic-9-diciembre-2026",
       "kind": "comunicado",
       "title": "¡Hoy vuelve el Rayo–Athletic! La jornada 8 se recalcula, pero NO hay jornada extra",
