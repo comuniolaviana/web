@@ -2,6 +2,17 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "previa-jornada-16-2026-12-11",
+      "kind": "previa",
+      "title": "¡Enol defiende el trono, Ubaldo busca la reacción y Vizcaíno quiere seguir dando guerra!",
+      "eyebrow": "📰 REDACCIÓN COMUNIO · PREVIA JORNADA 16",
+      "excerpt": "Enol afronta la jornada 16 con 44 puntos de ventaja. Analizamos los encuentros del viernes al lunes, los futbolistas de los 18 mánagers y los duelos que prometen emociones.",
+      "url": "previa-jornada-16-2026-12-11.html",
+      "round": 16,
+      "status": "previa",
+      "published_at": "2026-12-11T20:18:40.770Z"
+    },
+    {
       "id": "cronica-jornada-8-final-2026-12-10",
       "kind": "cronica",
       "title": "¡Ordieres vuelve del pasado! 19 puntos rescatados y la jornada 8 cambia de cara",
