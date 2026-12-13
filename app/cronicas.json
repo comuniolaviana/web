@@ -2,6 +2,19 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-16-domingo-2026-12-13",
+      "kind": "cronica",
+      "title": "¡Jonatan manda, Vizcaíno aprieta y Enol sobrevive al terremoto de Sivera!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 16 · DOMINGO PROVISIONAL",
+      "excerpt": "Jonatan encabeza con 52 puntos, Vizcaíno suma 48 y Enol y Pablo empatan a 39. Faltan cinco partidos, con mucha artillería pendiente en Comunio Laviana.",
+      "url": "cronica-jornada-16-domingo-2026-12-13.html",
+      "round": 16,
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "published_at": "2026-12-13T08:17:52.377Z"
+    },
+    {
       "id": "previa-jornada-16-2026-12-11",
       "kind": "previa",
       "title": "¡Enol defiende el trono, Ubaldo busca la reacción y Vizcaíno quiere seguir dando guerra!",
