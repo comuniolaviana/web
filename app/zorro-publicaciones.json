@@ -2,6 +2,22 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "premios-gallinas-2026-12-13",
+      "title": "🐔 Carlos abre la caza y el olfato de Laureano queda anotado",
+      "excerpt": "Valientes registrados, una gallina manual nueva y olfato nocturno pendiente.",
+      "url": "zorro-premios-gallinas-2026-12-13.html",
+      "category": "clausulas",
+      "published_at": "2026-12-13T21:30:00+01:00"
+    },
+    {
+      "id": "cronica-clausulas-2026-12-13",
+      "title": "🦊 ¡El dominó se cierra: nueve zorros y ningún corral a salvo!",
+      "excerpt": "Nueve cláusulas y un circuito cerrado de nueve entrenadores.",
+      "url": "zorro-cronica-clausulas-2026-12-13.html",
+      "category": "clausulas",
+      "published_at": "2026-12-13T21:30:00+01:00"
+    },
+    {
       "id": "alerta-clausulas-2026-12-13",
       "title": "🦊 ¡Nueve zarpazos, dos cadenas cruzadas y ningún corral tranquilo!",
       "url": "zorro-alerta-clausulas-2026-12-13.html",
