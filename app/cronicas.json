@@ -2,6 +2,19 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-16-lunes-2026-12-14",
+      "kind": "cronica",
+      "title": "¡Vizcaíno asalta el liderato, Pablo amenaza y Enol pierde terreno ante Ubaldo!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 16 · LUNES PROVISIONAL",
+      "excerpt": "Vizcaíno lleva 69 puntos, Pablo 66 y Borja 61. Ubaldo recorta distancia a Enol y el Espanyol–Celta todavía puede cambiar la jornada.",
+      "url": "cronica-jornada-16-lunes-2026-12-14.html",
+      "round": 16,
+      "status": "provisional",
+      "provisional": true,
+      "provisionalGeneral": true,
+      "published_at": "2026-12-14T13:10:28.889Z"
+    },
+    {
       "id": "cronica-jornada-16-domingo-2026-12-13",
       "kind": "cronica",
       "title": "¡Jonatan manda, Vizcaíno aprieta y Enol sobrevive al terremoto de Sivera!",
@@ -9,7 +22,7 @@
       "excerpt": "Jonatan encabeza con 52 puntos, Vizcaíno suma 48 y Enol y Pablo empatan a 39. Faltan cinco partidos, con mucha artillería pendiente en Comunio Laviana.",
       "url": "cronica-jornada-16-domingo-2026-12-13.html",
       "round": 16,
-      "status": "provisional",
+      "status": "archived-provisional",
       "provisional": true,
       "provisionalGeneral": true,
       "published_at": "2026-12-13T08:17:52.377Z"
