@@ -2,6 +2,18 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-16",
+      "kind": "cronica",
+      "title": "¡Laureano se lleva la jornada, Ubaldo aprieta y Enol cobra por la cola!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 16 · FINAL",
+      "excerpt": "Laureano gana la jornada con 73 puntos, Pablo firma 70 y Vizcaíno 69. Enol conserva el liderato con 1.074, solo 25 más que Ubaldo. Ordieres, Nazaré y Enol tienen compensaciones previstas.",
+      "url": "cronica-jornada-16.html",
+      "round": 16,
+      "status": "final",
+      "provisionalGeneral": false,
+      "published_at": "2026-12-15T05:26:19.345Z"
+    },
+    {
       "id": "cronica-jornada-16-lunes-2026-12-14",
       "kind": "cronica",
       "title": "¡Vizcaíno asalta el liderato, Pablo amenaza y Enol pierde terreno ante Ubaldo!",
@@ -9,7 +21,7 @@
       "excerpt": "Vizcaíno lleva 69 puntos, Pablo 66 y Borja 61. Ubaldo recorta distancia a Enol y el Espanyol–Celta todavía puede cambiar la jornada.",
       "url": "cronica-jornada-16-lunes-2026-12-14.html",
       "round": 16,
-      "status": "provisional",
+      "status": "archived-provisional",
       "provisional": true,
       "provisionalGeneral": true,
       "published_at": "2026-12-14T13:10:28.889Z"
