@@ -2412,6 +2412,123 @@
           "value": 40880000
         }
       ]
+    },
+    {
+      "round": 16,
+      "order": 20,
+      "status": "final",
+      "label": "Jornada 16 · Final",
+      "source": "Tres capturas oficiales de Comunio aportadas por la organización el 15 de diciembre de 2026; 18 acumulados verificados contra el histórico de las jornadas anteriores.",
+      "results": [
+        {
+          "id": "Enol",
+          "position": 16,
+          "points": 41,
+          "value": 91110000
+        },
+        {
+          "id": "Ubaldo",
+          "position": 6,
+          "points": 60,
+          "value": 72890000
+        },
+        {
+          "id": "Laureano",
+          "position": 1,
+          "points": 73,
+          "value": 93470000
+        },
+        {
+          "id": "Jesus",
+          "position": 13,
+          "points": 52,
+          "value": 72890000
+        },
+        {
+          "id": "Jonatan",
+          "position": 9,
+          "points": 56,
+          "value": 78690000
+        },
+        {
+          "id": "Nazaré",
+          "position": 17,
+          "points": 40,
+          "value": 48650000
+        },
+        {
+          "id": "Vizcaino",
+          "position": 3,
+          "points": 69,
+          "value": 60840000
+        },
+        {
+          "id": "Adrian",
+          "position": 14,
+          "points": 51,
+          "value": 63020000
+        },
+        {
+          "id": "Eduardo",
+          "position": 7,
+          "points": 58,
+          "value": 60410000
+        },
+        {
+          "id": "PABLO",
+          "position": 2,
+          "points": 70,
+          "value": 77230000
+        },
+        {
+          "id": "Efren",
+          "position": 7,
+          "points": 58,
+          "value": 77010000
+        },
+        {
+          "id": "Carlos",
+          "position": 9,
+          "points": 56,
+          "value": 65720000
+        },
+        {
+          "id": "Dani",
+          "position": 12,
+          "points": 53,
+          "value": 58730000
+        },
+        {
+          "id": "Jorge",
+          "position": 11,
+          "points": 54,
+          "value": 61850000
+        },
+        {
+          "id": "David",
+          "position": 4,
+          "points": 67,
+          "value": 53170000
+        },
+        {
+          "id": "Borja",
+          "position": 5,
+          "points": 61,
+          "value": 71720000
+        },
+        {
+          "id": "Juanin",
+          "position": 14,
+          "points": 51,
+          "value": 50830000
+        },
+        {
+          "id": "Ordieres",
+          "position": 18,
+          "points": 21,
+          "value": 40340000
+        }
+      ]
     }
   ]
 }
