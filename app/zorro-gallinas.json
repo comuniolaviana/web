@@ -3,11 +3,11 @@
   "participants": [
     {
       "name": "Jorge",
-      "hens": 3
+      "hens": 4
     },
     {
       "name": "Borja",
-      "hens": 1
+      "hens": 2
     },
     {
       "name": "Jonatan",
@@ -47,6 +47,10 @@
     },
     {
       "name": "Vizcaíno",
+      "hens": 1
+    },
+    {
+      "name": "Juanín",
       "hens": 1
     }
   ]
