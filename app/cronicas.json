@@ -2,6 +2,17 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-17-domingo-2026-12-20",
+      "kind": "cronica",
+      "title": "¡Raphinha pone a Enol en cabeza, Pablo aprieta y Dani empieza la Navidad bajo cero!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 17 · DOMINGO PROVISIONAL",
+      "excerpt": "Enol lidera con 49, Pablo suma 45 y Ubaldo 43. Crónica breve con los 18 mánagers, jugadores destacados y posibles remontadas.",
+      "url": "cronica-jornada-17-domingo-2026-12-20.html",
+      "round": 17,
+      "status": "provisional",
+      "published_at": "2026-12-20T08:20:53.750Z"
+    },
+    {
       "id": "previa-jornada-17-2026-12-18",
       "kind": "previa",
       "title": "¡Última jornada antes del turrón! Barça–Real Sociedad, Deportivo–Real Madrid y las bajas de la jornada",
