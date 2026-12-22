@@ -2,6 +2,17 @@
   "season": "2026/27",
   "articles": [
     {
+      "id": "cronica-jornada-17-final-2026-12-22",
+      "kind": "cronica",
+      "title": "¡Enol gana, Efrén resucita y Carlos se cuela en el podio navideño!",
+      "eyebrow": "🎙️ REDACCIÓN COMUNIO · JORNADA 17 · FINAL OFICIAL",
+      "excerpt": "Enol 82, Efrén 76 y Carlos 72. Las 18 puntuaciones oficiales, la clasificación general y el sorprendente cero de Jorge.",
+      "url": "cronica-jornada-17-final-2026-12-22.html",
+      "round": 17,
+      "status": "final",
+      "published_at": "2026-12-22T05:17:30.574Z"
+    },
+    {
       "id": "cronica-jornada-17-lunes-2026-12-21",
       "kind": "cronica",
       "title": "¡Enol manda, Efrén resucita y el lunes promete una última batalla!",
@@ -9,7 +20,7 @@
       "excerpt": "Enol 84, Efrén 76 y Jonatan y Jorge 68. Las remontadas del domingo y el Athletic–Betis que todavía puede cambiarlo todo.",
       "url": "cronica-jornada-17-lunes-2026-12-21.html",
       "round": 17,
-      "status": "provisional",
+      "status": "archived-provisional",
       "published_at": "2026-12-21T05:23:41.149Z"
     },
     {
@@ -20,7 +31,7 @@
       "excerpt": "Enol lidera con 49, Pablo suma 45 y Ubaldo 43. Crónica breve con los 18 mánagers, jugadores destacados y posibles remontadas.",
       "url": "cronica-jornada-17-domingo-2026-12-20.html",
       "round": 17,
-      "status": "provisional",
+      "status": "archived-provisional",
       "published_at": "2026-12-20T08:20:53.750Z"
     },
     {
