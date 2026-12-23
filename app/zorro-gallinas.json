@@ -15,7 +15,7 @@
     },
     {
       "name": "Carlos",
-      "hens": 1
+      "hens": 2
     },
     {
       "name": "Ordieres",
@@ -27,7 +27,7 @@
     },
     {
       "name": "Jesús",
-      "hens": 2
+      "hens": 3
     },
     {
       "name": "Laureano",
@@ -47,10 +47,14 @@
     },
     {
       "name": "Vizcaíno",
-      "hens": 2
+      "hens": 3
     },
     {
       "name": "Juanín",
+      "hens": 1
+    },
+    {
+      "name": "Pablo",
       "hens": 1
     }
   ]
