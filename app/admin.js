@@ -180,9 +180,20 @@ async function reconcileOperations(){
       results[j]={status:issues.length?"different":"ok",expected:exp,official:chosen.off,issues};
     }
 
+    // Detectar también ventas/compras con Equipo Malo registradas en Comunio
+    // pero nunca comunicadas en la app. Excluir compraventas ordinarias.
+    for(let i=0;i<official.length;i++){
+      if(used.has(i))continue;
+      const off=official[i];
+      const isBadSale=normParty(off.buyer)===normParty("equipomalo");
+      const isBadBuy=normParty(off.seller)===normParty("equipomalo");
+      if(!isBadSale&&!isBadBuy)continue;
+      results.push({status:"official_only",expected:null,official:off,
+        kind:isBadSale?"Venta Equipo Malo":"Compra Equipo Malo",
+        issues:["Operación presente en Comunio oficial sin registro correspondiente en la aplicación. El aviso por WhatsApp no sustituye el registro obligatorio."]});
+    }
+
     const ok=results.filter(x=>x.status==="ok").length;
-    // Solo se validan operaciones ejecutadas en nuestra aplicación.
-    // Las compraventas ordinarias de Comunio quedan fuera del comparador.
     const issues=results.length-ok;
 
     $("reconcileAppCount").textContent=expected.length;
@@ -191,8 +202,8 @@ async function reconcileOperations(){
     $("reconcileSummary").classList.remove("hidden");
 
     const updated=isCanonical?" · comprobado contra el historial pegado de Comunio oficial":(stats.actualizado?` · estadísticas actualizadas ${esc(stats.actualizado)}`:"");
-    if(!expected.length){
-      $("reconcileMsg").innerHTML=`No hay operaciones de nuestra aplicación registradas el <b>${esc(day)}</b> para comparar${updated}.`;
+    if(!results.length){
+      $("reconcileMsg").innerHTML=`No hay operaciones de la aplicación ni movimientos con Equipo Malo sin registrar el <b>${esc(day)}</b>${updated}.`;
       return;
     }
 
@@ -225,13 +236,13 @@ function operationDifferences(exp,off){
 }
 function renderReconcileRow(r,isCanonical=false){
   const ok=r.status==="ok";
-  const title=ok?"🟢 Coincide con Comunio":r.status==="missing"?"🔴 Solo en la app · falta en Comunio":"🔴 Diferencias con Comunio";
+  const title=ok?"🟢 Coincide con Comunio":r.status==="missing"?"🔴 Solo en la app · falta en Comunio":r.status==="official_only"?"🔴 Solo en Comunio · falta en la app":"🔴 Diferencias con Comunio";
   const actual=r.official?`<div class="reconcile-actual"><span>${isCanonical?"Comunio oficial":"Histórico importado"}</span><b>${esc(routeText(r.official))}</b><em>${moneyES(r.official.price)}</em></div>`:"";
   const diffs=r.issues.length?`<ul>${r.issues.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
   return `<article class="reconcile-row ${ok?"ok":"issue"}">
-    <div class="reconcile-row-head"><span>${title}</span><small>${esc(r.expected.kind)}</small></div>
-    <strong class="reconcile-player">${esc(r.expected.player)}</strong>
-    <div class="reconcile-expected"><span>App</span><b>${esc(routeText(r.expected))}</b><em>${moneyES(r.expected.price)}</em></div>
+    <div class="reconcile-row-head"><span>${title}</span><small>${esc(r.expected?.kind||r.kind)}</small></div>
+    <strong class="reconcile-player">${esc(r.expected?.player||r.official?.player||"—")}</strong>
+    ${r.expected?`<div class="reconcile-expected"><span>App</span><b>${esc(routeText(r.expected))}</b><em>${moneyES(r.expected.price)}</em></div>`:`<div class="reconcile-expected"><span>App</span><b>Sin registrar</b></div>`}
     ${actual}${diffs}
   </article>`;
 }
